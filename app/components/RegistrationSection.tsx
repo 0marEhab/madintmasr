@@ -23,7 +23,7 @@ export default function RegistrationSection() {
         </div>
 
         {/* Form Container */}
-        <form className="flex flex-col gap-4">
+        <form className="flex flex-col gap-4 md:gap-6">
           
           {/* Full Name */}
           <input 
@@ -32,33 +32,33 @@ export default function RegistrationSection() {
             className={`w-full ${inputBaseClasses}`}
           />
 
-          {/* Phone Number */}
-          <input 
-            type="tel" 
-            placeholder={tForm('phone')} 
-            className={`w-full ${inputBaseClasses}`}
-          />
-
-          {/* Row: Country Code & Email */}
-          <div className="flex gap-4">
+          {/* Row: Country Code & Phone */}
+          <div className="flex flex-row gap-3 md:gap-4">
             <input 
               type="text" 
               placeholder={tForm('countryCode')} 
-              className={`w-28 md:w-32 ${inputBaseClasses}`}
+              className={`w-24 md:w-32 ${inputBaseClasses}`}
             />
             <input 
-              type="email" 
-              placeholder={tForm('email')} 
+              type="tel" 
+              placeholder={tForm('phone')} 
               className={`flex-1 ${inputBaseClasses}`}
             />
           </div>
 
+          {/* Email */}
+          <input 
+            type="email" 
+            placeholder={tForm('email')} 
+            className={`w-full ${inputBaseClasses}`}
+          />
+
           {/* Compound Dropdown (Select) */}
           <select 
-            className={`w-32 md:w-40 appearance-none cursor-pointer ${inputBaseClasses} text-gray-500`}
+            className={`w-full md:w-1/2 appearance-none cursor-pointer ${inputBaseClasses} text-gray-500`}
             style={{
               backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b7280'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E")`,
-              backgroundPosition: 'left 1rem center',
+              backgroundPosition: 'left 1.5rem center',
               backgroundRepeat: 'no-repeat',
               backgroundSize: '1.2em 1.2em',
             }}
@@ -72,7 +72,7 @@ export default function RegistrationSection() {
           {/* Submit Button */}
           <button 
             type="submit" 
-            className="w-24 md:w-28 h-10 mt-2 bg-white text-gray-900 text-sm font-bold rounded-full hover:bg-gray-100 transition-colors focus:outline-none focus:ring-2 focus:ring-white/50"
+            className="w-full md:w-32 h-12 mt-2 md:mt-4 bg-white text-gray-900 text-sm md:text-base font-bold rounded-full hover:bg-gray-100 transition-colors focus:outline-none focus:ring-2 focus:ring-white/50"
           >
             {tForm('submit')}
           </button>
