@@ -26,13 +26,13 @@ export default function ProjectDetails({
   return (
     <div className="w-full bg-black text-white font-sans py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 space-y-32">
-        
+
         {/* =========================================
             SECTION 1: Location (Image Right, Text Left) 
             ========================================= */}
         <ImageTextSection
           title={locationTitle}
-          imageSrc={locationImage} 
+          imageSrc={locationImage}
           imageAlt={locationTitle}
         >
           <div className="space-y-4 text-center lg:text-start">
@@ -50,10 +50,10 @@ export default function ProjectDetails({
             ========================================= */}
         <ImageTextSection
           title={featuresTitle}
-          imageSrc={featuresImage} 
+          imageSrc={featuresImage}
           imageAlt={featuresTitle}
           reverse={true}
-          imageAspectRatio="aspect-[4/5]"
+          imageAspectRatio=""
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 w-full text-gray-300 text-lg text-start">
             {featuresList.map((feature, idx) => (

@@ -21,7 +21,7 @@ export const compoundsData = [
       'قريب من وسط القاهرة والمعادي.'
     ],
     detailsFeaturesTitle: 'خدمات ومميزات الكمبوند',
-    detailsFeaturesImage: '/taj city/imageye___-_imgi_63_3-1.webp',
+    detailsFeaturesImage: '/taj city/imageye___-_imgi_60_2-1.webp',
     detailsFeaturesList: [
       "مؤسسات تعليمية",
       "مراكز تجارية",
@@ -38,7 +38,7 @@ export const compoundsData = [
     ],
     galleryImages: [
       "/taj city/imageye___-_imgi_60_2-1.webp",
-      "/taj city/imageye___-_imgi_63_3-1.webp", 
+      "/taj city/imageye___-_imgi_63_3-1.webp",
       "/taj city/imageye___-_imgi_77_Banner20Desktop20122092024170758.webp"
     ]
   },
