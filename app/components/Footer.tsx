@@ -36,11 +36,11 @@ export default function Footer() {
       <div className="mt-20 flex flex-col items-center text-center">
         <p className="text-lg font-bold mb-5">{t('contactDetails')}</p>
         <a
-          href="tel:01061010672"
+          href="tel:+201206016520"
           dir="ltr"
           className="px-6 py-2 border border-gray-400 rounded-full text-sm font-medium hover:bg-white hover:text-black transition-colors duration-300"
         >
-          01061010672
+          +20 12 06016520
         </a>
       </div>
 
@@ -53,7 +53,11 @@ export default function Footer() {
           <img src="whitelogo.webp" className='w-64' alt="" />
         </div>
 
-        <p className="text-xs text-gray-300 font-sans mt-8" dir="ltr">
+        <p className="text-sm text-gray-400 font-sans mt-12 text-center px-4 max-w-2xl font-bold">
+          {t('disclaimer')}
+        </p>
+
+        <p className="text-xs text-gray-500 font-sans mt-4" dir="ltr">
           {t('rights')}
         </p>
       </div>

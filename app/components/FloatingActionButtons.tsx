@@ -7,7 +7,9 @@ export default function FloatingActionButtons() {
     <div className="fixed bottom-6 left-6 flex flex-col items-center gap-3 z-50" dir="ltr">
       {/* WhatsApp Button */}
       <a 
-        href="#" 
+        href="https://wa.me/201206016520" 
+        target="_blank"
+        rel="noopener noreferrer"
         className="flex items-center justify-center w-11 h-11 text-white transition-transform bg-green-500 rounded-full shadow-lg hover:scale-105"
         aria-label="WhatsApp"
       >
@@ -18,7 +20,7 @@ export default function FloatingActionButtons() {
 
       {/* Phone Button */}
       <a 
-        href="#" 
+        href="tel:+201206016520" 
         className="flex items-center justify-center w-11 h-11 text-white transition-transform bg-red-600 rounded-full shadow-lg hover:scale-105"
         aria-label="Call Us"
       >

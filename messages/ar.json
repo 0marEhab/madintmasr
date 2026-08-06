@@ -152,6 +152,7 @@
     "salesInquiry": "للاستفسار والتواصل مع قسم المبيعات",
     "dataRegistration": "تسجيل البيانات",
     "contactDetails": "اتصل بنا لمزيد من التفاصيل",
+    "disclaimer": "هذه الصفحة ملك لشركة تسويق عقارى وليست الصفحه الرسمية",
     "rights": "Madinet Masr All rights reserved - 2024 ©"
   },
   "Form": {
@@ -160,8 +161,11 @@
     "countryCode": "كود الدولة",
     "email": "البريد الاليكتروني ( اختياري )",
     "compound": "كمبوند",
-    "tajCity": "تاج سيتي",
-    "sarai": "سراي",
+    "tajCity": "Taj City",
+    "sarai": "Sarai",
+    "talala": "Talala",
+    "elmTreePark": "Elm Tree Park",
+    "theButterfly": "The Butterfly",
     "submit": "تسجيل"
   },
   "About": {

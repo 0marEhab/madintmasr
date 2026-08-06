@@ -152,6 +152,7 @@
     "salesInquiry": "For inquiries and contact with the sales department",
     "dataRegistration": "Data Registration",
     "contactDetails": "Contact us for more details",
+    "disclaimer": "This page belongs to a real estate marketing company and is not the official page.",
     "rights": "Madinet Masr All rights reserved - 2024 ©"
   },
   "Form": {
@@ -162,6 +163,9 @@
     "compound": "Compound",
     "tajCity": "Taj City",
     "sarai": "Sarai",
+    "talala": "Talala",
+    "elmTreePark": "Elm Tree Park",
+    "theButterfly": "The Butterfly",
     "submit": "Register"
   },
   "About": {
