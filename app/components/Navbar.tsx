@@ -32,63 +32,61 @@ export default function Navbar() {
   };
 
   return (
-    <nav 
+    <nav
       // Using fixed positioning so it overlays smoothly when scrolling down
-      className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ease-in-out ${
-        isScrolled 
-          ? 'bg-white/95 backdrop-blur-md shadow-md py-3' 
+      className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ease-in-out ${isScrolled
+          ? 'bg-white/95 backdrop-blur-md shadow-md py-3'
           : 'bg-white py-5 shadow-sm'
-      }`}
+        }`}
       dir={locale === 'ar' ? 'rtl' : 'ltr'}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
-        
+
         {/* LOGO */}
         <div className="flex items-center">
           <Link href={`/${locale}`} className="flex-shrink-0 relative group">
-            <img 
-              src="/logo.webp" 
-              className={`transition-all duration-300 group-hover:scale-105 ${
-                isScrolled ? 'w-24 md:w-28' : 'w-28 md:w-32'
-              }`} 
-              alt="Madinet Masr Logo" 
+            <img
+              src="/logo.webp"
+              className={`transition-all duration-300 group-hover:scale-105 ${isScrolled ? 'w-24 md:w-28' : 'w-28 md:w-32'
+                }`}
+              alt="Madinet Masr Logo"
             />
           </Link>
         </div>
 
         {/* DESKTOP LINKS */}
         <div className="hidden lg:flex items-center gap-8">
-          
+
           <Link href={`/${locale}#taj-city`} className="relative font-bold text-gray-800 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
             {t('tajCity')}
             <span className="absolute -bottom-1.5 right-0 w-0 h-[2px] bg-red-600 transition-all duration-300 group-hover:w-full"></span>
           </Link>
-          
-          <Link href={`/${locale}#sarai`} className="relative font-medium text-gray-400 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
+
+          <Link href={`/${locale}#sarai`} className="relative font-medium text-gray-800 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
             {t('sarai')}
             <span className="absolute -bottom-1.5 right-0 w-0 h-[2px] bg-red-600 transition-all duration-300 group-hover:w-full"></span>
           </Link>
-          
+
           <Link href={`/${locale}#the-butterfly`} className="relative font-bold text-gray-800 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
             {t('theButterfly')}
             <span className="absolute -bottom-1.5 right-0 w-0 h-[2px] bg-red-600 transition-all duration-300 group-hover:w-full"></span>
           </Link>
-          
+
           <Link href={`/${locale}#talala`} className="relative font-bold text-gray-800 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
             {t('talala')}
             <span className="absolute -bottom-1.5 right-0 w-0 h-[2px] bg-red-600 transition-all duration-300 group-hover:w-full"></span>
           </Link>
-          
+
           <Link href={`/${locale}#about`} className="relative font-bold text-gray-800 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
             {t('aboutUs')}
             <span className="absolute -bottom-1.5 right-0 w-0 h-[2px] bg-red-600 transition-all duration-300 group-hover:w-full"></span>
           </Link>
-          
+
           {/* Vertical Divider */}
           <div className="w-px h-5 bg-gray-300 mx-1"></div>
 
           {/* Language Switcher */}
-          <button 
+          <button
             onClick={switchLanguage}
             className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-gray-50 hover:bg-gray-100 transition-colors border border-gray-200"
           >
@@ -99,7 +97,7 @@ export default function Navbar() {
 
         {/* MOBILE MENU BUTTON */}
         <div className="lg:hidden flex items-center">
-          <button 
+          <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className="p-2 text-gray-800 hover:text-red-600 transition-colors focus:outline-none"
             aria-label="Toggle Mobile Menu"
@@ -117,10 +115,9 @@ export default function Navbar() {
       </div>
 
       {/* MOBILE MENU OVERLAY */}
-      <div 
-        className={`lg:hidden absolute top-full right-0 w-full bg-white border-t border-gray-100 shadow-2xl transition-all duration-300 ease-in-out overflow-hidden ${
-          isMobileMenuOpen ? 'max-h-[400px] opacity-100 py-4' : 'max-h-0 opacity-0 py-0'
-        }`}
+      <div
+        className={`lg:hidden absolute top-full right-0 w-full bg-white border-t border-gray-100 shadow-2xl transition-all duration-300 ease-in-out overflow-hidden ${isMobileMenuOpen ? 'max-h-[400px] opacity-100 py-4' : 'max-h-0 opacity-0 py-0'
+          }`}
       >
         <div className="flex flex-col px-6 space-y-4">
           <Link href={`/${locale}#taj-city`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('tajCity')}</Link>
@@ -128,10 +125,10 @@ export default function Navbar() {
           <Link href={`/${locale}#the-butterfly`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('theButterfly')}</Link>
           <Link href={`/${locale}#talala`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('talala')}</Link>
           <Link href={`/${locale}#about`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('aboutUs')}</Link>
-          
+
           <div className="h-px bg-gray-200 my-2"></div>
-          
-          <button 
+
+          <button
             onClick={() => { switchLanguage(); setIsMobileMenuOpen(false); }}
             className="flex items-center justify-between w-full p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors border border-gray-200"
           >

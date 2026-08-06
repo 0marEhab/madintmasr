@@ -35,11 +35,11 @@ export default function ProjectDetails({
           imageSrc={locationImage} 
           imageAlt={locationTitle}
         >
-          <div className="space-y-4">
+          <div className="space-y-4 text-center lg:text-start">
             <p>{locationDescription}</p>
-            <ul className="list-disc list-inside space-y-2 text-gray-400">
+            <ul className="list-disc ms-5 space-y-2 text-gray-400 text-start">
               {locationPoints.map((point, idx) => (
-                <li key={idx}>{point}</li>
+                <li key={idx} className="pl-2 rtl:pl-0 rtl:pr-2">{point}</li>
               ))}
             </ul>
           </div>
@@ -55,11 +55,11 @@ export default function ProjectDetails({
           reverse={true}
           imageAspectRatio="aspect-[4/5]"
         >
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 w-full text-gray-300 text-lg">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 w-full text-gray-300 text-lg text-start">
             {featuresList.map((feature, idx) => (
-              <div key={idx} className="flex items-center gap-3">
-                <span className="w-2 h-2 bg-red-600 rounded-full"></span>
-                <span>{feature}</span>
+              <div key={idx} className="flex items-start gap-3">
+                <span className="w-2 h-2 bg-red-600 rounded-full mt-2.5 flex-shrink-0"></span>
+                <span className="flex-1">{feature}</span>
               </div>
             ))}
           </div>

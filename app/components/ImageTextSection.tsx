@@ -35,12 +35,14 @@ export default function ImageTextSection({
       </div>
 
       {/* Text Side */}
-      <div className={`w-full ${reverse ? 'lg:w-7/12' : 'lg:w-1/2'} flex flex-col items-start text-right space-y-6`}>
-        <div className="space-y-4">
+      <div className={`w-full ${reverse ? 'lg:w-7/12' : 'lg:w-1/2'} flex flex-col items-center lg:items-start text-center lg:text-start space-y-6`}>
+        <div className="space-y-4 flex flex-col items-center lg:items-start w-full">
           <h2 className="text-3xl lg:text-4xl font-bold tracking-wide">
             {title}
           </h2>
-          <DecorativeDivider />
+          <div className="flex justify-center lg:justify-start w-full">
+            <DecorativeDivider />
+          </div>
         </div>
         
         <div className="w-full text-gray-300 text-base lg:text-lg leading-relaxed">
