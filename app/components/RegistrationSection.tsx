@@ -91,13 +91,7 @@ export default function RegistrationSection() {
           <select
             name="compound"
             required
-            className={`w-full md:w-1/2 appearance-none cursor-pointer ${inputBaseClasses} text-gray-500`}
-            style={{
-              backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b7280'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E")`,
-              backgroundPosition: 'left 1.5rem center',
-              backgroundRepeat: 'no-repeat',
-              backgroundSize: '1.2em 1.2em',
-            }}
+            className={`w-full md:w-1/2 cursor-pointer ${inputBaseClasses} text-gray-900`}
             defaultValue=""
           >
             <option value="" disabled hidden>{tForm('compound')}</option>
