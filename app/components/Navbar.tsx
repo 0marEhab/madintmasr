@@ -62,7 +62,7 @@ export default function Navbar() {
             <span className="absolute -bottom-1.5 right-0 w-0 h-[2px] bg-red-600 transition-all duration-300 group-hover:w-full"></span>
           </Link>
 
-          <Link href={`/${locale}#sarai`} className="relative font-medium text-gray-800 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
+          <Link href={`/${locale}#sarai`} className="relative font-bold text-gray-800 transition-colors hover:text-red-600 group text-sm uppercase tracking-wider">
             {t('sarai')}
             <span className="absolute -bottom-1.5 right-0 w-0 h-[2px] bg-red-600 transition-all duration-300 group-hover:w-full"></span>
           </Link>
@@ -121,7 +121,7 @@ export default function Navbar() {
       >
         <div className="flex flex-col px-6 space-y-4">
           <Link href={`/${locale}#taj-city`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('tajCity')}</Link>
-          <Link href={`/${locale}#sarai`} className="font-medium text-gray-400 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('sarai')}</Link>
+          <Link href={`/${locale}#sarai`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('sarai')}</Link>
           <Link href={`/${locale}#the-butterfly`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('theButterfly')}</Link>
           <Link href={`/${locale}#talala`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('talala')}</Link>
           <Link href={`/${locale}#about`} className="font-bold text-gray-800 hover:text-red-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>{t('aboutUs')}</Link>
