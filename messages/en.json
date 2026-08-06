@@ -1,0 +1,172 @@
+{
+  "Navbar": {
+    "tajCity": "Taj City",
+    "sarai": "Sarai",
+    "theButterfly": "The Butterfly",
+    "talala": "Talala",
+    "aboutUs": "About Us",
+    "language": "العربية",
+    "langIcon": "🇪🇬"
+  },
+  "HomePage": {
+    "featuresTitle": "Prices starting from 6 Million",
+    "featureDownpayment": "Downpayments starting from 5%",
+    "featureArea": "Areas starting from 60 m",
+    "featureInstallments": "Installments up to 15 years",
+    "featureVilla": "S Villa",
+    "projectsSectionTitle": "Our Projects"
+  },
+  "Compounds": {
+    "taj-city": {
+      "introTitle": "Taj City Compound",
+      "introDescription": "Taj City Compound is one of the most prominent integrated residential projects in New Cairo, enjoying an exceptional location directly in front of the JW Marriott Hotel on the Suez Road.",
+      "locationTitle": "Taj City Location",
+      "locationDescription": "Taj City features easy access to various parts of Cairo thanks to its vital location.",
+      "locationPoints": [
+        "Located directly on the Suez Road.",
+        "Overlooks the JW Marriott Hotel.",
+        "5 minutes from 90th Street.",
+        "5 minutes from the airport.",
+        "Close to the Ring Road.",
+        "10 minutes to Nasr City and Heliopolis.",
+        "Close to Downtown Cairo and Maadi."
+      ],
+      "detailsFeaturesTitle": "Compound Services & Features",
+      "detailsFeaturesList": [
+        "Educational institutions",
+        "Commercial centers",
+        "Medical clinics",
+        "Private garages",
+        "Sports tracks",
+        "Children's play area",
+        "Restaurants and cafes",
+        "Sports club",
+        "Gym",
+        "Spa",
+        "Green spaces",
+        "Artificial lakes"
+      ]
+    },
+    "talala": {
+      "introTitle": "TALALA New Heliopolis",
+      "introDescription": "The latest Madinet Masr project offers a modern concept for residential living in the heart of New Heliopolis.",
+      "locationTitle": "TALALA New Heliopolis Location",
+      "locationDescription": "The project is located in the heart of New Heliopolis, close to major axes and services:",
+      "locationPoints": [
+        "Middle Ring Road.",
+        "Mohamed Naguib Axis.",
+        "Fifth Settlement.",
+        "90th Street and Golden Square.",
+        "Cairo International Airport.",
+        "Madinaty and Al Rehab.",
+        "American University in Cairo (AUC).",
+        "Suez Road."
+      ],
+      "detailsFeaturesTitle": "TALALA Services & Features",
+      "detailsFeaturesList": [
+        "Elegant architectural designs",
+        "Diverse spaces",
+        "Integrated services",
+        "Flexible payment systems",
+        "Strategic location",
+        "Construction quality"
+      ]
+    },
+    "elm-tree-park": {
+      "introTitle": "Elm Tree Park",
+      "introDescription": "The first residential community inspired by university life in Egypt — inspired by the atmosphere of Cambridge and Boston.",
+      "locationTitle": "Elm Tree Park Location",
+      "locationDescription": "The project is located within Sarai Compound in New Cairo in a strategic location near major roads and axes:",
+      "locationPoints": [
+        "Madinaty.",
+        "Al Amal Axis.",
+        "Ring Road.",
+        "New Administrative Capital.",
+        "New Capital Gardens Palm Hills.",
+        "American University in Cairo (AUC).",
+        "Suez Road."
+      ],
+      "detailsFeaturesTitle": "Elm Tree Park Services & Features",
+      "detailsFeaturesList": [
+        "Vast green spaces",
+        "Modern designs",
+        "Flexible payment plans",
+        "Quiet atmosphere inspired by universities",
+        "Nature and tranquility",
+        "Modern life"
+      ]
+    },
+    "the-butterfly": {
+      "introTitle": "The Butterfly",
+      "introDescription": "A luxurious villa community combining privacy and nature in the heart of Mostakbal City.",
+      "locationTitle": "The Butterfly Location",
+      "locationDescription": "The project is located in the heart of Mostakbal City, directly in front of Al Amal Axis, near:",
+      "locationPoints": [
+        "New Administrative Capital.",
+        "New Cairo.",
+        "Fifth Settlement.",
+        "Madinaty and Al Rehab.",
+        "Sarai Compound.",
+        "Suez Road and Ring Road.",
+        "American University in Cairo (AUC).",
+        "Cairo International Airport."
+      ],
+      "detailsFeaturesTitle": "The Butterfly Features",
+      "detailsFeaturesList": [
+        "Standalone villas",
+        "Townhouses",
+        "Modern designs",
+        "Low-density community",
+        "Vast green spaces",
+        "Flexible payment systems up to 8 years"
+      ]
+    },
+    "sarai-new-cairo": {
+      "introTitle": "Sarai New Cairo",
+      "introDescription": "An integrated community combining nature and modern life. Sarai New Cairo is one of the most prominent Madinet Masr projects in New Cairo, combining modern design, vast green spaces, and integrated services to offer a balanced residential experience suitable for different lifestyles.",
+      "locationTitle": "Sarai Compound Location",
+      "locationDescription": "The project features a strategic location close to the New Administrative Capital, with easy access to major roads and main axes. The project is located on Al Amal Axis in the heart of New Cairo, near major vital destinations:",
+      "locationPoints": [
+        "Ring Road.",
+        "New Administrative Capital.",
+        "American University in Cairo (AUC).",
+        "Cairo International Airport.",
+        "Suez Road."
+      ],
+      "detailsFeaturesTitle": "Services and Facilities",
+      "detailsFeaturesList": [
+        "Integrated sports club",
+        "Health club and gym",
+        "Children's entertainment areas",
+        "Green spaces and landscape",
+        "Artificial lakes",
+        "Commercial areas",
+        "Schools and universities",
+        "Hypermarket",
+        "Banks",
+        "24/7 security and guard services"
+      ]
+    }
+  },
+  "Footer": {
+    "salesInquiry": "For inquiries and contact with the sales department",
+    "dataRegistration": "Data Registration",
+    "contactDetails": "Contact us for more details",
+    "rights": "Madinet Masr All rights reserved - 2024 ©"
+  },
+  "Form": {
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "countryCode": "Country Code",
+    "email": "Email (Optional)",
+    "compound": "Compound",
+    "tajCity": "Taj City",
+    "sarai": "Sarai",
+    "submit": "Register"
+  },
+  "About": {
+    "title": "Madinet Masr",
+    "p1": "Madinet Masr is the leading company in the fields of construction, building, and real estate development in Egypt.",
+    "p2": "It is one of the largest real estate companies in Egypt, distinguished by its long experience within the real estate market. The company has been keen to introduce a new concept for residential life while providing all services and facilities to meet the client's needs. It has always been keen on choosing modern architectural designs that attract investors, as well as choosing excellent locations."
+  }
+}
