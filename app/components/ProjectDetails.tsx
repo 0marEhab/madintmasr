@@ -24,8 +24,8 @@ export default function ProjectDetails({
   galleryImages
 }: ProjectDetailsProps) {
   return (
-    <div className="w-full bg-black text-white font-sans py-12">
-      <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 space-y-12">
+    <div className="w-full bg-black text-white font-sans py-6">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 space-y-6">
 
         {/* =========================================
             SECTION 1: Location (Image Right, Text Left) 

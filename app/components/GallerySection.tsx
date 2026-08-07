@@ -26,7 +26,7 @@ export default function GallerySection({ images }: GallerySectionProps) {
   }
 
   return (
-    <section className="w-full bg-black py-12">
+    <section className="w-full bg-black py-6">
       <div className="relative max-w-[95%] mx-auto">
 
         {/* Previous Button */}
