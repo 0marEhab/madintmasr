@@ -35,8 +35,8 @@ export default function Navbar() {
     <nav
       // Using fixed positioning so it overlays smoothly when scrolling down
       className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ease-in-out ${isScrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-md py-3'
-          : 'bg-white py-5 shadow-sm'
+        ? 'bg-white/95 backdrop-blur-md shadow-md py-3'
+        : 'bg-white py-5 shadow-sm'
         }`}
       dir={locale === 'ar' ? 'rtl' : 'ltr'}
     >
@@ -47,7 +47,7 @@ export default function Navbar() {
           <Link href={`/${locale}`} className="flex-shrink-0 relative group">
             <img
               src="/logo.webp"
-              className={`transition-all duration-300 group-hover:scale-105 ${isScrolled ? 'w-24 md:w-28' : 'w-28 md:w-32'
+              className={`transition-all duration-300 group-hover:scale-105 ${isScrolled ? 'w-12 md:w-28' : 'w-12 md:w-32'
                 }`}
               alt="Madinet Masr Logo"
             />

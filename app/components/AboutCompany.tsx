@@ -17,7 +17,7 @@ export default function AboutMadinetMasr() {
           <img
             src="/logo.webp"
             alt="Madinet Masr Logo"
-            className="w-full max-w-[28rem] object-contain rounded-lg p-4" 
+            className="w-full max-w-[12rem] object-contain rounded-lg p-4"
           />
         </div>
 

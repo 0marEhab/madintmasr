@@ -49,9 +49,6 @@ export default function Footer() {
       */}
       <div className="mt-32 flex flex-col items-center">
         {/* Madinet Masr Brand Assembly */}
-        <div className="flex flex-col items-center">
-          <img src="whitelogo.webp" className='w-64' alt="" />
-        </div>
 
         <p className="text-sm text-gray-400 font-sans mt-12 text-center px-4 max-w-2xl font-bold">
           {t('disclaimer')}
