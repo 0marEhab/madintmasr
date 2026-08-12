@@ -9,7 +9,7 @@ export default function FloatingActionButtons() {
       <div className="relative flex items-center justify-center">
         <div className="absolute inset-0 bg-[#25D366] rounded-full animate-ping opacity-75" style={{ animationDuration: '3s' }}></div>
         <a
-          href="https://wa.me/201206016520"
+          href={`https://wa.me/201206016520?text=${encodeURIComponent('أريد معرفة المزيد عن الأسعار، المساحات، وأحدث العروض المتاحة في مشروعات مدينة مصر')}`}
           target="_blank"
           rel="noopener noreferrer"
           className="relative flex items-center justify-center w-12 h-12 text-white transition-transform duration-300 bg-[#25D366] rounded-full shadow-lg hover:scale-110"
